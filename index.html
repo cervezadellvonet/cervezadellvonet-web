@@ -4,124 +4,122 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dell Vone't | Cerveza Artesanal Patagonia</title>
-
+    <meta name="description" content="Dell Vone't, cerveza artesanal de Junín de los Andes, Patagonia Argentina.">
     <link rel="stylesheet" href="style.css">
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
-
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 
 <body>
-    
 
-<header class="hero">
-
-    <div class="overlay"></div>
-
-   <div class="contenido">
-
-    <img src="img/logo.png" class="logo" alt="Logo Dell Vone't">
-
-    <h2 class="slogan">
-        Inspirada por la Patagonia.
-    </h2>
-
-    <p class="descripcion">
-Desde 2012 elaboramos cerveza artesanal con la misma pasión del primer día.
-Cada estilo cuenta una historia, nacida del tiempo, el trabajo y el corazón que ponemos en cada elaboración.
-</p>
-
-    <a href="#cervezas" class="boton">
-        Descubrí nuestras cervezas
+<nav class="menu">
+    <a href="#inicio" class="menu-bonete" aria-label="Inicio">
+        <img src="img/bonete-blanco-tras.png" alt="Dell Vone't">
     </a>
 
-</div>
+    <ul class="menu-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#historia">Historia</a></li>
+        <li><a href="#cervezas">Cervezas</a></li>
+        <li><a href="#fabrica">La fábrica</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
 
+<header class="hero" id="inicio">
+    <div class="hero-content">
+        <p class="hero-eyebrow">CERVEZA ARTESANAL · JUNÍN DE LOS ANDES</p>
+
+        <h1>Dell Vone't</h1>
+
+        <p class="hero-description">
+            Cerveza artesanal de la Patagonia.
+            Nacida entre montañas, lagos y ríos.
+        </p>
+
+        <a href="#cervezas" class="boton">Descubrí nuestras cervezas</a>
+    </div>
+
+    <a href="#historia" class="scroll-down" aria-label="Bajar a la historia">
+        ↓
+    </a>
 </header>
-<section id="historia" class="historia">
 
+<section id="historia" class="historia">
     <div class="historia-foto">
-        <img src="img/fabrica_nevada.jpg" alt="Fábrica Dell Vone't">
+        <img src="img/fabrica nevada.jpg" alt="Fábrica Dell Vone't en Junín de los Andes">
     </div>
 
     <div class="historia-info">
-
-        <h2>Nuestra Historia</h2>
-
+        <span class="eyebrow">DE JUNÍN DE LOS ANDES AL MUNDO</span>
+        <h2>Nuestra historia</h2>
         <p>
-            Dell Vone't nació en 2012 como un proyecto impulsado por la pasión por la cerveza artesanal.
-            Con el tiempo encontró en la Patagonia el lugar donde su identidad terminó de tomar forma.
-            Hoy seguimos elaborando cada estilo con la misma dedicación, inspirados por las montañas,
-            los lagos y los ríos que rodean Junín de los Andes.
+            Dell Vone't nació en 2012, impulsada por la pasión por la cerveza artesanal.
+            Con el tiempo, Junín de los Andes y la Patagonia se convirtieron en parte
+            fundamental de nuestra identidad.
         </p>
+        <p>
+            Cada elaboración busca transmitir algo de este lugar: sus montañas,
+            sus lagos, sus ríos y esa forma particular de vivir la Patagonia.
+        </p>
+    </div>
+</section>
 
+<section id="cervezas" class="seccion cervezas">
+    <div class="seccion-cabecera">
+        <span class="eyebrow">NUESTRA FAMILIA</span>
+        <h2>Nuestras cervezas</h2>
+        <p>Ocho estilos. Ocho historias. Una misma pasión por hacer buena cerveza.</p>
     </div>
 
+    <div class="cards">
+        <article class="card"><span>01</span><h3>Blonde Ale</h3><p>Fresca, equilibrada y fácil de disfrutar.</p></article>
+        <article class="card"><span>02</span><h3>Honey Beer</h3><p>Suave y delicada, con el aporte de la miel.</p></article>
+        <article class="card"><span>03</span><h3>Session IPA</h3><p>Lúpulo, frescura y mucha tomabilidad.</p></article>
+        <article class="card"><span>04</span><h3>American IPA</h3><p>Aromática, intensa y de carácter lupulado.</p></article>
+        <article class="card card-destacada"><span>05</span><h3>IPA Argenta</h3><p>Una IPA con identidad y lúpulos argentinos.</p></article>
+        <article class="card"><span>06</span><h3>American Amber Ale</h3><p>Malta, color y un amargor equilibrado.</p></article>
+        <article class="card"><span>07</span><h3>Rossi-Drums</h3><p>Frutos rojos y el lado más creativo de Dell Vone't.</p></article>
+        <article class="card"><span>08</span><h3>American Barleywine</h3><p>Potente, compleja y para disfrutar sin apuro.</p></article>
+    </div>
 </section>
 
-<section id="cervezas">
-
-<h2>Nuestras Cervezas</h2>
-
-<div class="cards">
-
-<div class="card">🍺 Blonde Ale</div>
-
-<div class="card">🍯 Honey Beer</div>
-
-<div class="card">🌿 Session IPA</div>
-
-<div class="card">🇺🇸 American IPA</div>
-
-<div class="card">🇦🇷 IPA Argenta</div>
-
-<div class="card">🔥 American Amber Ale</div>
-
-<div class="card">🍓 Rossi-Drums Frutos Rojos</div>
-
-<div class="card">🍷 American Barleywine</div>
-
-</div>
-
+<section id="fabrica" class="fabrica">
+    <div class="fabrica-imagen">
+        <img src="img/barriles.jpg" alt="Barriles Dell Vone't">
+    </div>
+    <div class="fabrica-info">
+        <span class="eyebrow">EL LUGAR DONDE TODO EMPIEZA</span>
+        <h2>La fábrica</h2>
+        <p>
+            Detrás de cada cerveza hay tiempo, trabajo y cuidado.
+            Desde la cocción hasta la maduración, cada etapa forma parte de la historia de cada estilo.
+        </p>
+        <a href="#galeria" class="boton boton-outline">Conocé más</a>
+    </div>
 </section>
-</section>
+
 
 <section id="contacto" class="contacto">
-
+    <span class="eyebrow">HABLEMOS</span>
     <h2>¿Hablamos de cerveza?</h2>
-
-    <p>
-        Si querés conocer nuestros estilos, realizar un pedido o visitar la fábrica,
-        escribinos. Será un gusto ayudarte.
-    </p>
+    <p>Para pedidos, consultas, visitas o simplemente para conocer más sobre Dell Vone't.</p>
 
     <div class="datos-contacto">
-
-        <p>📍 Junín de los Andes - Neuquén - Patagonia Argentina</p>
-
-        <p>📞 +54 2972 530257</p>
-
-        <p>📧 hola@cervezadellvonet.com.ar</p>
-
-        <p>📷 Instagram: @cervezadellvonet</p>
-
+        <a href="mailto:hola@cervezadellvonet.com.ar">✉ hola@cervezadellvonet.com.ar</a>
+        <a href="tel:+542972530257">☎ +54 2972 530257</a>
+        <a href="https://wa.me/542972530257" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.instagram.com/cervezadellvonet/" target="_blank" rel="noopener">Instagram · @cervezadellvonet</a>
+        <span>Junín de los Andes · Neuquén · Patagonia Argentina</span>
     </div>
-
 </section>
 
 <footer>
-
-<p>Dell Vone't · Junín de los Andes · Patagonia Argentina</p>
-
-</footer>
-<footer>
-
-<p>Dell Vone't · Junín de los Andes · Patagonia Argentina</p>
-
+    <img src="img/logo.png" alt="Dell Vone't" class="footer-logo">
+    <p>Junín de los Andes · Patagonia Argentina</p>
 </footer>
 
 <script src="script.js"></script>
-
 </body>
 </html>
